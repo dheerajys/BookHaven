@@ -1,0 +1,20 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`EmailList() > should match snapshot 1`] = `
+<DocumentFragment>
+  <div
+    class="MuiScopedCssBaseline-root css-11q7txx-MuiScopedCssBaseline-root"
+  >
+    <h1
+      class="MuiTypography-root MuiTypography-h1 css-19g477o-MuiTypography-root"
+    >
+      Email list
+    </h1>
+    <p
+      class="MuiTypography-root MuiTypography-p-md css-dr8tot-MuiTypography-root"
+    >
+      Loading...
+    </p>
+  </div>
+</DocumentFragment>
+`;

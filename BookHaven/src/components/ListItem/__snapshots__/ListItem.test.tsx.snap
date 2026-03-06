@@ -1,0 +1,35 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ListItem component > matches snapshot 1`] = `
+<DocumentFragment>
+  <div
+    class="css-18jehu"
+  >
+    <span
+      class="MuiTypography-root MuiTypography-p-md css-37jdci-MuiTypography-root"
+    >
+      Test Item
+    </span>
+    <button
+      aria-disabled="false"
+      aria-live="off"
+      class="MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium css-1e6y48t-MuiButtonBase-root-MuiButton-root"
+      data-icononly="false"
+      data-loading="false"
+      id="button_delete_email_item_Test Item"
+      tabindex="0"
+      type="button"
+    >
+      <span
+        class="MuiTypography-root MuiTypography-button-md css-1du4vvz-MuiTypography-root"
+        data-element="button-text"
+      >
+        Delete
+      </span>
+      <span
+        class="MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root"
+      />
+    </button>
+  </div>
+</DocumentFragment>
+`;

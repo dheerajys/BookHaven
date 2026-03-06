@@ -1,0 +1,71 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`AddEmailForm component > matches snapshot 1`] = `
+<DocumentFragment>
+  <div
+    class="MuiScopedCssBaseline-root css-11q7txx-MuiScopedCssBaseline-root"
+  >
+    <form
+      class="css-1xiu08z"
+    >
+      <div>
+        <div
+          class="MuiFormControl-root MuiFormControl-marginNormal MuiTextField-root css-4lc2ra-MuiFormControl-root-MuiTextField-root"
+        >
+          <label
+            class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeSmall MuiInputLabel-outlined css-c7g76u-MuiFormLabel-root-MuiInputLabel-root"
+            data-shrink="true"
+            for="email"
+            id="email-label"
+          >
+            Email
+          </label>
+          <div
+            class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl MuiInputBase-sizeSmall css-1dy28v7-MuiInputBase-root-MuiOutlinedInput-root"
+          >
+            <input
+              aria-invalid="false"
+              aria-required="false"
+              class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputSizeSmall css-v5y5uy-MuiInputBase-input-MuiOutlinedInput-input"
+              id="email"
+              placeholder="Your email"
+              type="email"
+              value=""
+            />
+            <fieldset
+              aria-hidden="true"
+              class="MuiOutlinedInput-notchedOutline css-1p1r6dk-MuiOutlinedInput-notchedOutline"
+            >
+              <legend
+                class="css-yjsfm1"
+              >
+                <span>
+                  Email
+                </span>
+              </legend>
+            </fieldset>
+          </div>
+        </div>
+      </div>
+      <button
+        aria-disabled="false"
+        aria-label="Submit"
+        aria-live="off"
+        class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-disableElevation MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-disableElevation css-garjev-MuiButtonBase-root-MuiButton-root"
+        data-icononly="false"
+        data-loading="false"
+        id="button_submit_add_email_form"
+        tabindex="0"
+        type="submit"
+      >
+        <span
+          class="MuiTypography-root MuiTypography-button-md css-1ajgzhr-MuiTypography-root"
+          data-element="button-text"
+        >
+          Submit
+        </span>
+      </button>
+    </form>
+  </div>
+</DocumentFragment>
+`;
